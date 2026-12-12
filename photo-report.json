@@ -1,0 +1,1216 @@
+{
+ "de": {
+  "stories": 126,
+  "with_photo": 126,
+  "sources": {
+   "themenfoto": 66,
+   "commons-suche+ki": 6,
+   "wikipedia-suche+ki": 27,
+   "wikipedia-thema+ki": 10,
+   "ki-suche": 17
+  },
+  "photos": [
+   {
+    "story": "Explosion in serbischer Sprengstofffabrik",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "US-Kongress verhindert drohenden Shutdown",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Cyberangriff auf Billigfluglinien",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Angriff auf Moschee in Milwaukee",
+    "photo": "SS-Kaserne Nürnberg 001.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Bahnstrecke Hamburg‑Berlin bleibt verspätet",
+    "photo": "Wiesedamm Brücke Aussicht.jpg",
+    "article": "",
+    "how": "commons-suche+ki"
+   },
+   {
+    "story": "AfD-Regierung in Sachsen-Anhalt: Erste Probleme",
+    "photo": "Regierungspräsidium - panoramio.jpg",
+    "article": "Regierungspräsidium",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Trotz hoher Kosten: Bahn wird auf sanierter Strecke Hamburg-Berlin unpünktlicher",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Feuerpause in der Ukraine angekündigt",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Mpox- und Shamonda-Fälle steigen in Deutschland",
+    "photo": "Colorized transmission electron micrograph of monkeypox virus particles (green).jpg",
+    "article": "Mpox",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Klingbeil tritt nicht erneut an",
+    "photo": "Lars Klingbeil (23498113691).jpg",
+    "article": "",
+    "how": "commons-suche+ki"
+   },
+   {
+    "story": "Feuerpausen-Deal und anhaltende Angriffe",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Eisenkot wird neuer Premierminister",
+    "photo": "Knesset Israeli Parliament Building (41404889170).jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Bundestag beschließt Pflegereform",
+    "photo": "Reichstagsgebäude von Westen.jpg",
+    "article": "Reichstagsgebäude",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Wohngeld 2027: Erhöhung fällt aus",
+    "photo": "Reichstag, Berlín, Alemania, 2016-04-21, DD 46-48 HDR.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Mohring aus CDU ausgeschlossen",
+    "photo": "Portrait Mike Mohring.jpg",
+    "article": "Mike Mohring",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Autoexplosion in Kiew tötet vier Menschen",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Netanjahu und neue Regierung im Fokus",
+    "photo": "Jerusalem Knesset Building (2067268685).jpg",
+    "article": "Knesset",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Busangriff in Saporischschja",
+    "photo": "Над проспектом Металургів.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Spritpreisdeckel 2027: Bundestag beschließt Regelung",
+    "photo": "Regierungsviertel, Berlin-Mitte, 170325, ako.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Shamonda-Virus erstmals in Deutschland nachgewiesen",
+    "photo": "Krwiodawstwo3.JPG",
+    "article": "Blutspende",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Eisenkot wird neuer israelischer Premier",
+    "photo": "Gadi Eisenkot 2 (cropped).jpg",
+    "article": "Eisenkot",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Von der Leyen kündigt 2029 als EU-Kommission",
+    "photo": "(Ursula von der Leyen) 2019.07.16. Ursula von der Leyen presents her vision to MEPs 2 (cropped).jpg",
+    "article": "Europäische Kommission",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Klingbeil sucht Kandidaten für SPD-Vorsitz",
+    "photo": "2025-05-05 Unterzeichnung des Koalitionsvertrages der 21. Wahlperiode des Bundestages by Sandro Halank–049 (cropped).jpg",
+    "article": "Lars Klingbeil",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Anklage fordert 13 Jahre Haft für Markus Braun",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "AfD beantragt Kündigung von Rundfunkverträgen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Mercedes-Benz: Bonuskürzungen und Standortschutz",
+    "photo": "Mercedes-Benz-Werk Hamburg (Hamburg-Heimfeld).Tempo-Werk.1.phb.ajb.jpg",
+    "article": "",
+    "how": "commons-suche+ki"
+   },
+   {
+    "story": "AfD-Ministerpräsident an MPK-Konferenz",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ministerpräsidenten diskutieren AfD-Teilnahme",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Jahrespressekonferenz: Putin gibt sich siegessicher und schwört Volk ein",
+    "photo": "Владимир Путин (18-06-2023) (cropped).jpg",
+    "article": "Wladimir Wladimirowitsch Putin",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Nobelpreise in Stockholm und Oslo verliehen",
+    "photo": "Entrance ticket to the 1975 Nobel Prize ceremony, back.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "UN-Konferenz: Wasser und KI im Fokus",
+    "photo": "Stralsund, Krankenhaus West, Haus (2013-07-21) 13, by Klugschnacker in Wikipedia.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Organspende: Gesetzesänderung und Reaktionen",
+    "photo": "Sammersee 2015 - Good God Organ Trio (05).jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Ergänzung zum Bargeld: EU macht Weg frei für digitalen Euro",
+    "photo": "Exhibition view – “Inventing Anna” at ARTBOX.PROJECT Basel 2.0 (2023).jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Schwesig kündigt SPD-Kandidatur an",
+    "photo": "Görslow Stasiunterlagen-Behörde Außenstelle Schwerin 2014-03-30 15.JPG",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Bundestag beschließt Widerspruchsregelung Organspende",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Wirecard-Prozess: Staatsanwaltschaft stellt Strafanträge",
+    "photo": "Justizpalast Nürnberg 032.JPG",
+    "article": "Staatsanwaltschaft",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Siegmund-Wahl in Sachsen-Anhalt",
+    "photo": "(2026) AfD Ulrich Siegmund 160856370 cropped.jpg",
+    "article": "Ulrich Siegmund",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Nvidia-Chef Huang bekommt symbolisches Gehalt",
+    "photo": "Jensen Huang Stanford 2026-04-30 010 (cropped).jpg",
+    "article": "Jensen Huang",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Nvidia-Chef: Gehalt auf einen Dollar reduziert",
+    "photo": "Jensen huang stanford 2026-04-30 025.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Dianas Rachekleid versteigert",
+    "photo": "Bloemknop van een Clematis texensis ´Princess Diana´. 20-07-2021 (actm.).jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Fed erhöht Leitzins erneut",
+    "photo": "2025 construction Eccles Federal Reserve Building Washington DC 2025-12-17 13-25-19.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Erholung nach Fed-Votum: Wall Street steckt die Zinserhöhung weg",
+    "photo": "View of Manhattan from Brooklyn Bridge Park, New York City, 20231005 0914 2148.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Stadt im Krisenmodus: Stromausfall in Bernau lässt Tausende im Dunkeln",
+    "photo": "Bernau bei Berlin Stadtmauer (6).JPG",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "12‑Uhr‑Regel soll ab Januar aufgehoben werden",
+    "photo": "Bundesministerium der Finanzen.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "AfD übernimmt Macht in Sachsen-Anhalt",
+    "photo": "00 1582 Landtag Sachsen-Anhalt.jpg",
+    "article": "",
+    "how": "commons-suche+ki"
+   },
+   {
+    "story": "AfD-Wahl in Sachsen-Anhalt",
+    "photo": "2023 Bavaria state election polls.png",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "ElringKlinger trennt sich von Vorstandschef",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Selenskyj kritisiert Trump wegen fehlender Unterstützung",
+    "photo": "President Trump and Ukrainian President Zelenskyy Clash During Meeting in Oval Office, Feb. 28, 2025.jpg",
+    "article": "Disput zwischen Trump und Selenskyj im Weißen Haus 2025",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Bundestag entscheidet über Organspende",
+    "photo": "2020-02-13 Deutscher Bundestag IMG 3367 by Stepro.jpg",
+    "article": "Stephan Pilsinger",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Zwischen Handball und Polizei: Deutschlands Kapitänin jagt Sex-Erpresser",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Erneuerbare Stromanteil erreicht Rekord",
+    "photo": "Renewable electricity generation Germany 1990-2016.png",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "AfD-Verbotsverfahren: Mehr Länder fordern Prüfung",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "EU-Parlament: Kooperations- und Klimaschutzthemen",
+    "photo": "Hungarian Parliament Building illuminated at night, Budapest (2025).jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Schwacher Start ins Quartal: Deutsche Exporte erleben größtes Minus seit zwei Jahren",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "AfD-Regierung in Sachsen-Anhalt im Fokus",
+    "photo": "Neues Rathaus in Magdeburg 01.jpg",
+    "article": "Neues Rathaus (Magdeburg)",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Anzahl der Kriegsdienstverweigerer steigt",
+    "photo": "Bundesarchiv Bild 183-1990-0117-025, Berlin, Pressekonferenz Totalverweigerer.jpg",
+    "article": "Kriegsdienstverweigerung in Deutschland",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "AfD-Wahl in Sachsen-Anhalt",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Anstieg der Firmenpleiten in Deutschland",
+    "photo": "Duisburg, Niederrheinische Industrie- und Handelskammer Duisburg - Wesel - Kleve Dm582 IMG 8713 2019-03-22 10.34.jpg",
+    "article": "Industrie- und Handelskammer",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "26 Tote bei Luftangriffen in Saporischschja",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Kita-Betreuer verurteilt wegen Kindesmissbrauch",
+    "photo": "Darmstadt Mathildenplatz 13 Landgericht 001.JPG",
+    "article": "Landgericht Darmstadt",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Zwei Jahre nach Assad-Sturz",
+    "photo": "Damascus coll.jpg",
+    "article": "Damaskus",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Auswahl des ersten AfD-Ministerpräsidenten",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Chemieindustrie: Strukturbruch und Produktionsrückgang",
+    "photo": "Castrop-Rauxel Ruetgers Chemicals GmbH 02.jpg",
+    "article": "Chemieindustrie",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Proteste und Wahl in Sachsen-Anhalt",
+    "photo": "Magdeburg, Bei der Hauptwache - Neues Rathaus und Guericke-Denkmal.jpg",
+    "article": "",
+    "how": "commons-suche+ki"
+   },
+   {
+    "story": "Rentenreform und internationale Ereignisse",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Rentenreform und Hackerangriffe im Fokus",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Sachsen-Anhalt: Regierungskonflikte und AfD-Beteiligung",
+    "photo": "2022-11-04-Mehrfamilienhaus-Rheinbabenallee.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Myanmar, Trump, Sachsen-Anhalt: Medienberichterstattung",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Neutrale Berichterstattung zu Audi, Schach, Notre-Dame, Unicredit",
+    "photo": "Audi in Neckarsulm - panoramio.jpg",
+    "article": "Audi",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Merz zu Chanukka: \"Zeichen des Lichts und der Hoffnung\"",
+    "photo": "Hanuka-Menorah.jpg",
+    "article": "Chanukka",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Aktuelles zum Krieg in der Ukraine",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Übereinstimmende Medienberichte - Rentenreform wird verschoben und kommt erst nächstes Jahr ins Kabinett",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Energiepolitik - Wirtschaftsministerin Reiche bekräftigt ihre Forderung nach Kürzungen bei der Ökostromforderung",
+    "photo": "AC SO Karlspreis-Europa-Forum 2026 13. Mai Katherina Reiche III.jpg",
+    "article": "Katherina Reiche",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+    "photo": "2026 Iran war collage.jpg",
+    "article": "Irankrieg 2026",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Sachsen-Anhalt: AfD-Ministerpräsidentenwahl im Fokus",
+    "photo": "Landtag Sachsen-Anhalt Luftbild.jpg",
+    "article": "Landtag von Sachsen-Anhalt (Gebäude)",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Mehrere Ereignisse in Medienberichterstattung",
+    "photo": "SS-Kaserne Nürnberg 001.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Frankreich mit Kantersieg über Färöer weiter",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Trump droht Truppenabzug aus Europa",
+    "photo": "US military bases in Germany.png",
+    "article": "Ausländische Militärbasen in Deutschland",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "SPD-Politikerin Grimm-Benne zieht Kandidatur zurück",
+    "photo": "Petra Grimm-Benne 2281.jpg",
+    "article": "Petra Grimm-Benne",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "EU, China, Strom und Politik im Fokus",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Le Pen und Meloni diskutieren EU-Reform",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ukraine-Gespräche und Medienkritik",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ministerpräsidentenwahl in Sachsen-Anhalt",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Eisenkot kündigt Minderheitsregierung an",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "EU-Chefdiplomatin kritisiert Trump und Kushner",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Wartezeiten für Facharzttermine",
+    "photo": "Stralsund, Krankenhaus West, Haus (2013-07-21) 13, by Klugschnacker in Wikipedia.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Flixtrain-Tickets jetzt bei der Deutschen Bahn",
+    "photo": "Flixtrain Departing Köln Hbf.jpg",
+    "article": "Flixtrain",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Opposition gewinnt Nordzypern-Parlamentswahl",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Wadephul fordert mehr Einsatz Chinas für Ukraine",
+    "photo": "Skyline of Beijing CBD with B-5906 approaching (20211016171955) (1).jpg",
+    "article": "Peking, China",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "SIPRI-Bericht zur Rüstungsindustrie: Die Welt rüstet weiter auf",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "EEG-Reform - Scheer (SPD) kritisiert Verhalten von Wirtschaftsministerin Reiche",
+    "photo": "Windpark Pilsum.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Sachsen-Anhalt: Landesverfassungsgericht erklärt Stimmzettel für dritten Wahlgang für ungültig",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Die Welt im Aufrüstungsrausch: Rekord bei Umsätzen",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Meer um sieben Grad wärmer: Super-El-Niño bedroht Tierwelt im Pazifik",
+    "photo": "Windpark Pilsum.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "CDU nominiert Kandidatin für Sachsen-Anhalt",
+    "photo": "Tamara Zieschang.webp",
+    "article": "Tamara Zieschang",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Binnenschiff auf der Ems kollidiert",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Drohnenangriff auf Riad-Wolkenkratzer",
+    "photo": "Riyadh Skyline.jpg",
+    "article": "Riad",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Israelischer Angriff tötet Hamas-Militärchef",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "CDU plant eigenen Kandidaten für Ministerpräsidentenwahl",
+    "photo": "2019-09-27 17-45 G90T3345 AL Commons Landtag.jpg",
+    "article": "Landtag von Sachsen-Anhalt",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Steinmeier ruft zu Zweistaatenlösung auf",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Mehr als 70 Tote bei Angriffen in Nigeria",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Le Pen und Meloni suchen Zusammenarbeit",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Pflegekasse und Zuschuss: Reform im Fokus",
+    "photo": "Pflegeheim Ilmenau.JPG",
+    "article": "Pflegeheim",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Habeck räumt ein: Atomausstieg war „ein Knacks“ – Deutschland hätte mehr günstigen Strom gehabt",
+    "photo": "MKr364989 Robert Habeck (Grüne BDK 2024).jpg",
+    "article": "Robert Habeck",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Grüne Parteitag: Mitte und Linke im Fokus",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "BSW-Spaltung um Wagenknecht",
+    "photo": "2025-04-29-Sahra Wagenknecht-Maischberger-3041.jpg",
+    "article": "Sahra Wagenknecht",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Wahl in Nordzypern: mögliche politische Veränderung",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Erschießung von Nidal Hasan",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Grüne Co-Vorsitzende wiedergewählt",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Erste US-Militärhinrichtung seit 65 Jahren",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Mercedes-Benz hält Werke in Deutschland",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "CIA-Chef spricht von Diplomatie im Frühjahr",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Israel greift Hamas-Kommandeur an",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Pflegeanträge steigen vor Reform",
+    "photo": "Stralsund, Krankenhaus West, Haus (2013-07-21) 1, by Klugschnacker in Wikipedia.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Erste US-Militärhinrichtung seit 65 Jahren",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Geiselnahme in pakistanischer Mine beendet",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Müller wird CDU-Vorsitzender in Sachsen-Anhalt",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Mehr als 600.000 russische Soldaten getötet",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Mehrere Tote nach russischen Luftangriffen",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Kanadischer Premierminister erhält Karlspreis",
+    "photo": "Mark Carney im Bundeskanzleramt 2025 (cropped).jpg",
+    "article": "Mark Carney",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Grüne bestätigen Brantner und Banaszak",
+    "photo": "MKr368983 Grüne BDK 2025 in Berlin.jpg",
+    "article": "",
+    "how": "commons-suche+ki"
+   },
+   {
+    "story": "CDU in Sachsen-Anhalt: neuer Vorsitzender gewählt",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Fehlende Quellenangaben in der Doktorarbeit?: Experte erhebt Plagiatsvorwürfe gegen BSW-Politikerin Wittig",
+    "photo": "FMS PTS Wien 3 int 05.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Spitze unterliegt Grüner Jugend: Grüne wollen Superreichen ans Geld und der Bürokratie an den Kragen",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Steuerreform kurz vor Winterpause",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   }
+  ]
+ },
+ "eu": {
+  "stories": 72,
+  "with_photo": 72,
+  "sources": {
+   "ki-suche": 8,
+   "themenfoto": 48,
+   "wikipedia-suche+ki": 10,
+   "commons-suche+ki": 3,
+   "wikipedia-thema+ki": 3
+  },
+  "photos": [
+   {
+    "story": "Puigdemont kehrt nach Spanien zurück",
+    "photo": "Barcelona El Prat 05.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Explosion in serbischer Sprengstofffabrik",
+    "photo": "Big bang bike (5771842910).jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "David Lisnard im Fokus",
+    "photo": "Remise du Prix de l'Enracinement-Simone Weil à David Lisnard par Ferréol Delmas au Sénat.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Busangriff in Zaporijjia",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Israel plant Rückkehr zu administrativen Haftungen",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Wohngeld 2027: Keine Erhöhung",
+    "photo": "2022-11-04-Mehrfamilienhaus-Rheinbabenallee.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Kyiv car bombing kills four",
+    "photo": "Destructions in Kyiv after Russian attack, 2023-12-13 (37).jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "KI im Arbeitsalltag bleibt zurück",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Budget 2027: Debatte in der Nationalversammlung",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Eisenkot wird neuer israelischer Premierminister",
+    "photo": "Jerusalem Knesset Building (2067268685).jpg",
+    "article": "Knesset",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Don McLean gestorben",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Nvidia-Affäre: Kritik und Kursrückgang",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "David Lisnard in den Medien",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Marine Le Pen: Gericht prüft Auflage vor Wahl",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Von der Leyen beendet Amtszeit 2029",
+    "photo": "Ursula von der Leyen 2024.jpg",
+    "article": "Ursula von der Leyen",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "EU-Budget-Verhandlungen verzögert",
+    "photo": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Putin’s televised press conference",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Nvidia-Chef reduziert Gehalt auf 1 Dollar",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Fed erhöht Zinsen trotz Trump‑Kritik",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "TF1 plant M6-Akquisition",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "AfD-Regierung will Rundfunkverträge kündigen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Opt-out-System für Organspende beschlossen",
+    "photo": "Stralsund, Krankenhaus West, Haus (2013-07-21) 3, by Klugschnacker in Wikipedia.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "AfD gewinnt Ministerpräsidentenposten",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Diana’s ‘revenge dress’ sold in New York",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "AfD gewinnt in Sachsen-Anhalt",
+    "photo": "Landtag Sachsen-Anhalt Luftbild.jpg",
+    "article": "Landtag von Sachsen-Anhalt (Gebäude)",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Präsidentschaft 2027: Umfragegleichstand",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Zelenskyy kritisiert Trump‑Politik",
+    "photo": "President Trump and Ukrainian President Zelenskyy Clash During Meeting in Oval Office, Feb. 28, 2025.jpg",
+    "article": "Disput zwischen Trump und Selenskyj im Weißen Haus 2025",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "AfD-Regierung in Sachsen-Anhalt",
+    "photo": "12-12-14-staatskanzlei-md-29.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Budget der Sécu: 49-3 und Motions",
+    "photo": "Bundesministerium der Finanzen.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ulrich Siegmund wird Ministerpräsident",
+    "photo": "120261208 103520 AfD supporters.jpg",
+    "article": "",
+    "how": "commons-suche+ki"
+   },
+   {
+    "story": "EU und Ukraine: Finanzierungspläne und politische Debatten",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "AfD gewinnt in Sachsen-Anhalt",
+    "photo": "2019-09-27 17-45 G90T3345 AL Commons Landtag.jpg",
+    "article": "Landtag von Sachsen-Anhalt",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Ukraine: Militärische Entwicklungen",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Proteste und Treffen angekündigt",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Berichterstattung über Ukraine und Politik",
+    "photo": "New Year's Eve from President of Ukraine Volodymyr Zelensky (31-12-2025) (cropped).jpg",
+    "article": "Wolodymyr Selenskyj",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Hackerangriffe und Sicherheitsmaßnahmen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "EU prüft staatliche Hilfe für französische Kernkraft",
+    "photo": "Olkiluoto Nuclear Power Plant 2015-07-21 001 (cropped).jpg",
+    "article": "EPR (Kernkraftwerk)",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "UK Social Media Ban and Audi Job Cuts",
+    "photo": "Audi in Neckarsulm - panoramio.jpg",
+    "article": "Audi",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "EU moves to ban two synthetic opioids linked to more than 30 deaths",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "‘€1.2 trillion of economic potential’: Meet the most powerful woman in European tech",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "UN increases its warnings over AI, including biological warfare threat",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "MEPs back Pablo Hernández de Cos for ECB president",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Trump warnt vor US-Shutdown",
+    "photo": "President Donald Trump meets with Congressional Leaders to Avert a Government Shutdown (G2IuGkcWgAAl7WY).jpg",
+    "article": "",
+    "how": "commons-suche+ki"
+   },
+   {
+    "story": "„Dieses Management, das Habeck in dieser Zeit zu verantworten hat, ist doch ziemlich dubios“",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Far-right AfD on verge of governing first German state as vote for premier looms",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Zelenskyy is right – Russia hates the UK | Zoe Williams",
+    "photo": "Windpark Pilsum.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Europäische Industrie im Wandel",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Nvidia-Affäre zieht weitere Kreise",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Le Pen trifft Meloni: Medienfokus",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Zelenskyy declines to call Trump his ‘friend’",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Gefährliche Glätte in Deutschland",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "UK liefert Ukraine neue Storm Shadow",
+    "photo": "Storm Shadow p1220865.jpg",
+    "article": "Storm Shadow",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Interdiction de dénuder avec l’IA : pourquoi la loi européenne n’est pas si simple à appliquer",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Le Pen fordert EU-Reform",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Rüstungsumsätze steigen auf Rekordniveau",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "MH370‑Suche wieder aufgenommen",
+    "photo": "The U.S. Navy assists in the search for Malaysia Airlines flight MH370. (13624291214).jpg",
+    "article": "",
+    "how": "commons-suche+ki"
+   },
+   {
+    "story": "Le Pen und Meloni in Rom: Zusammenarbeit",
+    "photo": "Rome Montage 2017.png",
+    "article": "Rom",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "G-20 und Ukraine: unterschiedliche Berichterstattungen",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Wadephul fordert mehr Einsatz für Ukraine-Frieden",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Emmanuel Macron inaugure ce lundi les vitraux contemporains de Notre-Dame de Paris",
+    "photo": "Cathédrale Notre-Dame de Paris, 20 March 2014.jpg",
+    "article": "Kathedrale Notre-Dame de Paris",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Eisenkot bildet Regierung in Israel",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Front stabilisiert, keine Concessions",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Israelische Armee tötet Hamas-Militärchef",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Nidal Hasan wird hingerichtet",
+    "photo": "Nidal Hasan, 2009.jpg",
+    "article": "Nidal Malik Hasan",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Mercedes-Benz und Arbeitszeit",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Marine Le Pen und LFI im Fokus",
+    "photo": "Marine Le Pen 2025 (cropped).jpg",
+    "article": "Marine Le Pen",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Mehrere Medien berichten über unterschiedliche Ereignisse",
+    "photo": "Hezbollah and Lebanon anti-Israel demonstrators Oslo 2009.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Mehr als 600.000 russische Soldaten getötet",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Unterschiedliche Berichterstattungen zu mehreren Ereignissen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 04.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Medienberichterstattung über europäische Politik",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Energieprojekte und politische Entscheidungen",
+    "photo": "Windpark Pilsum.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "MI6 warnt vor KI-Risiken",
+    "photo": "London - Millbank - View SE on SIS (Secret Intelligence Services, MI6) Building 1994 by Terry Farrell, Vauxhall Bridge 1906, St George Wharf 2003 & St George Wharf Tower (185 m, 52 floors) 2014 by Broadway Malya.jpg",
+    "article": "",
+    "how": "ki-suche"
+   }
+  ]
+ }
+}
