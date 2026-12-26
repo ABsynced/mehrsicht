@@ -1,0 +1,1810 @@
+{
+ "de": {
+  "stories": 216,
+  "with_photo": 216,
+  "sources": {
+   "themenfoto": 140,
+   "wikipedia-suche+ki": 41,
+   "wikipedia-thema+ki": 14,
+   "commons-suche+ki": 5,
+   "ki-suche": 16
+  },
+  "photos": [
+   {
+    "story": "Straßen gesperrt durch Schneefall in Tirol",
+    "photo": "Vergleich Wärmepumpe Heizkessel.png",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Spannungen USA-Kuba: US-Kriegsschiff vor Kuba: US-Militär hält sich bedeckt",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "DR Kongo: Zahl der Ebola-Toten steigt auf mehr als 7.000",
+    "photo": "Ebola virus em.png",
+    "article": "Orthoebolavirus",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Finnland: Luftraumverletzung und Abschuss",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Wildberger warnt vor KI-Abhängigkeit",
+    "photo": "Re-publica 2026 - Tag 2 (55280307652) (cropped - K. Wildberger).jpg",
+    "article": "Karsten Wildberger",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Boko Haram greift Tschad-Armee an",
+    "photo": "SS-Kaserne Nürnberg 001.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Feuerpause endet, Angriffe fortsetzen",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Asien - Hasina plant Rückkehr nach Bangladesch bis Montag",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Russland greift Kiew nach Waffenruhe an",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Deutsche Migrationspolitik: Vierjährige wohl trotz UN-Verbot nach Syrien zurückgeschoben",
+    "photo": "SS-Kaserne Nürnberg 001.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Waffenruhe in der Ukraine verlängern",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "US-Drohungen und Kuba-Krise",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Schüsse in Bad Saarow",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Finnland meldet Abschuss russischer Rakete",
+    "photo": "Aim 9.jpg",
+    "article": "AIM-9 Sidewinder",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Waffenruhe endet, Raketenangriffe fortsetzen",
+    "photo": "Житловий будинок на вул. Лобановського, 6-А після обстрілу.jpg",
+    "article": "Schlacht um Kiew (2022)",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "König Charles spricht über KI",
+    "photo": "P20260428DT-3982 (Charles III).jpg",
+    "article": "Charles III.",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "2027: Gesetzesänderungen und Kostensteigerungen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Papst ruft zu Menschlichkeit auf",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Kinderwunschbehandlung: Unterstützung soll einheitlich werden",
+    "photo": "Stralsund, Krankenhaus West, Haus (2013-07-27) 3, by Klugschnacker in Wikipedia.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Finnland meldet Luftraumverletzung",
+    "photo": "MiG-15 RB1.jpg",
+    "article": "Mikojan-Gurewitsch MiG-15",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Eisenkot kündigt Treffen mit Netanjahu an",
+    "photo": "Gadi Eisenkot 2 (cropped).jpg",
+    "article": "Gadi Eisenkot",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "El Niño‑Auswirkungen in Südamerika",
+    "photo": "Vergleich Wärmepumpe Heizkessel.png",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Spahn zieht Strafantrag zurück",
+    "photo": "2025-05-05 Unterzeichnung des Koalitionsvertrages der 21. Wahlperiode des Bundestages (Martin Rulsch) 170.jpg",
+    "article": "Jens Spahn",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Weihnachtsgottesdienst ohne Königin",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Explosion in Jülich, vermisster Mann",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Papst mahnt zu Menschlichkeit an Weihnachten",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Papst Leo XIV. spendet Weihnachtssegen",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Koalitionsverhandlungen in Berlin",
+    "photo": "Abgeordnetenhaus.jpg",
+    "article": "Wahl zum Abgeordnetenhaus von Berlin 2023",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Steinmeier hält letzte Weihnachtsrede",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Explosion in Wohnhaus",
+    "photo": "Building in Frankfurt am Main at night 2021-04-04 01.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Iran und Nahost: Konflikt eskaliert",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "MERS-Fälle in China: drei Infektionen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Astronauten reparieren ISS-Kühlkreislauf",
+    "photo": "The station pictured from the SpaceX Crew Dragon 5.jpg",
+    "article": "ISS",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Trump kündigt Chip-Exportgesetz an",
+    "photo": "US Capitol east side.JPG",
+    "article": "Kapitol der Vereinigten Staaten",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Trump erhöht Druck auf Kuba",
+    "photo": "Havana Capitol Building in 2019.jpg",
+    "article": "Kapitol (Havanna)",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "\"Wir wissen es noch nicht\": Trump kokettiert mit Entscheidung zu Kuba in den \"kommenden Wochen\"",
+    "photo": "Donald Trump official portrait.jpg",
+    "article": "Erste Präsidentschaft von Donald Trump",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "China-USA Chipstreit eskaliert",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "China plant Mondlandefähre 2027",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "KI reagiert bei Notfällen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Erdrutsch in Peru: Todeszahlen steigen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Konjunkturprognosen: Rocklänge oder High Heels als Anzeichen der Wirtschaftslage?",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Tages- und Festgeld: Steigende Zinsen – Gute Zeiten für Sparerinnen und Sparer",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "US-Ostküste: Wintersturm verursacht Flugverspätungen",
+    "photo": "Sturmfront auf Doppler-Radar-Schirm.jpg",
+    "article": "Wintersturm",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Raumfahrt: ISS-Astronauten absolvieren Außeneinsatz an Weihnachten",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Christmette im Petersdom: Botschaft der Hoffnung",
+    "photo": "St. Peter's Basilica Rome - 20140808 2350.jpg",
+    "article": "Petersdom",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Feuerpause im Ukraine-Krieg: Lage bleibt weitgehend ruhig",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Tabakbranche: Übernahme von Gauloises im Blick",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Bugatti von Schumacher versteigert",
+    "photo": "Bugatti EB 110 - Rétromobile 2020.jpg",
+    "article": "",
+    "how": "commons-suche+ki"
+   },
+   {
+    "story": "AfD-Justizminister und Büroleiter",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Kinshasa: 115 Tote nach Regen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Weihnachten in Bethlehem: Normalität nach Konflikten",
+    "photo": "Church of the Nativity (Bethlehem, 2008).jpg",
+    "article": "Bethlehem",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Verkauf von Meta-Brillen in den Niederlanden verboten",
+    "photo": "Containerhafen Hamburg - panoramio (2).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Explosion zerstört Haus in Jülich",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "El Niño‑Auswirkungen: Südamerika im Hochwasser",
+    "photo": "Vergleich Wärmepumpe Heizkessel.png",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Selbstmordanschlag in Pakistan, 27 Tote",
+    "photo": "Karachi from above.jpg",
+    "article": "Karatschi",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Meta-Brillen in den Niederlanden verboten",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Starlink-Drosselung im Ukraine-Krieg",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Bolivien: Bergleute aus überfluteter Goldmine gerettet",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Erste Waffenruhe im Ukraine-Krieg",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Angriffe auf Bahnpersonal steigen",
+    "photo": "Lautrereckengrumbach1.jpg",
+    "article": "Bahnhof Lauterecken-Grumbach",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Investor rettet TSV Havelse vor Insolvenz",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "USA und China verlängern Zollpause",
+    "photo": "Containerhafen Hamburg - panoramio (2).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Steinmeier hält letzte Weihnachtsansprache",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "UN bestätigt interimistische Generalsekretärin",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Grenzkontrollen in Deutschland ab Januar",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "FDP diskutiert Mehrheiten mit AfD",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Deeskalation im Handelsstreit – Trump verlängert Pause im Zollkonflikt mit China",
+    "photo": "Containerhafen Hamburg - panoramio (2).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Athens Mega‑Project: The Ellinikon",
+    "photo": "HellenikonMay2024.jpg",
+    "article": "The Ellinikon",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Mehr als eine Million neue SUVs",
+    "photo": "Vw touareg iii cr one million r-line 2020.jpg",
+    "article": "",
+    "how": "commons-suche+ki"
+   },
+   {
+    "story": "Waffenruhe zwischen Moskau und Kiew",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Künstliche Intelligenz: OpenAI-Chef will US-Behörde zur KI-Regulierung",
+    "photo": "Sam Altman speaking at TED (cropped).jpg",
+    "article": "Sam Altman",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Bamf entfernt Migrationstipps vor Weihnachten",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Steinmeier ruft zu Zusammenhalt in Weihnachtsansprache",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "+++ US-Zollpolitik +++: USA und China verlängern Frist im Zollstreit",
+    "photo": "Containerhafen Hamburg - panoramio (2).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Guterres-Nachfolge: „Historisch“: Übergangs-Generalsekretärin für UN bestätigt",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Paycenter Opfer eines Cyberangriffs",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Polizei ermittelt zu geplanten Angriffen auf Lula",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ermittlungen gegen 15 Extremisten: Anschläge bei Amtseinführung von Brasiliens Präsident Lula geplant",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Mehrere Ereignisse kurz vor Weihnachten",
+    "photo": "Stralsund, Krankenhaus West, Haus (2013-07-27) 3, by Klugschnacker in Wikipedia.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Südamerikanische Überschwemmungen durch El Niño",
+    "photo": "Vergleich Wärmepumpe Heizkessel.png",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Frankreich verlegt Präsidentschaftswahl vor",
+    "photo": "Emmanuel Macron February 2025.jpg",
+    "article": "Präsidentschaftswahl in Frankreich",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Finnische Luftwaffe schießt unbekanntes Flugobjekt ab",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Neutraler Überblick zu aktuellen Meldungen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Neutraler Überblick zu aktuellen Meldungen",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Spanisches Parlament konstituiert",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Medienberichterstattung zu aktuellen Themen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Vielfältige Tests: Wie Lebensmittelkontrolleure Wein sicherer machen",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Wegen Nähe zu Trump: Bericht: US-Justizausschuss will Infantino im Januar zum Verhör zwingen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Musk-Konzern greift zu: Tesla erhält Go für Kauf von schwäbischem Robotik-Spezialisten",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Behörde warnt: Sri Lanka: Verstoß gegen Artenschutz kann teuer werden",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Mehrere Medien berichten über unterschiedliche Ereignisse",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Berichterstattung über aktuelle Ereignisse",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Mehrere Ereignisse, unterschiedliche Perspektiven",
+    "photo": "Stralsund, Krankenhaus West, Haus (2013-07-27) 3, by Klugschnacker in Wikipedia.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Major: Feuerpause ein \"taktisches Manöver\" aus Moskau",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Berichterstattung zu aktuellen Ereignissen",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Netzausbau und Energiepolitik 2029",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Clint Eastwood im Alter von 96 Jahren gestorben",
+    "photo": "Clint Eastwood at 2010 New York Film Festival.jpg",
+    "article": "Clint Eastwood",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Russische Raketenangriffe vor Waffenruhe",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Spendenbereitschaft in Deutschland bleibt hoch",
+    "photo": "Tzedakah (charity) box, Charleston, 1820, silver, National Museum of American Jewish History.JPG",
+    "article": "Zedaka",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "SpaceX fängt beide Starship-Stufen ein",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "US-Militär übt in Karibik nahe Kuba",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Trump trifft Eisenkot in Florida",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Kommunen klagen gegen Pflegekosten",
+    "photo": "Bundesverfassungsgericht IMGP1634.jpg",
+    "article": "Bundesverfassungsgericht",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Trump trifft Eisenkot in Florida",
+    "photo": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "AfD-Verbotsdebatte: unterschiedliche Perspektiven",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Litauen schränkt Immobilienkauf für Russen ein",
+    "photo": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Haushalt und Markt: 2027 in Fokus",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Jemen: Tote bei Angriff auf Flüchtlingslager",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Wohnkosten steigen, Kaufoptionen bleiben",
+    "photo": "2022-11-04-Mehrfamilienhaus-Rheinbabenallee.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Trump plant Erweiterung des Weißen Hauses",
+    "photo": "WhSouthLawn.JPEG",
+    "article": "Südrasen des Weißen Hauses",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Bundeskanzler lehnt AfD-Verbotsgruppe ab",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Medienverträge in Sachsen-Anhalt kündigen",
+    "photo": "2019-09-27 17-45 G90T3345 AL Commons Landtag.jpg",
+    "article": "Landtag von Sachsen-Anhalt",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Sachsen-Anhalt kündigt Rundfunkverträge",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "EU kritisiert US-Exportbeschränkungen für Chips",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Sicherheit: Brandanschlag auf Rüstungsfirma in Süddeutschland vereitelt",
+    "photo": "KNDS Visitor Reception (München-Allach) 02.jpg",
+    "article": "Rüstungsfirma",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Krim-Brücke erneut Ziel von Drohnenangriffen",
+    "photo": "Vasco da Gama Bridge B&W (crop2).jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Commerzbank-Übernahme: Vorstandskonflikt endet",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Marktbericht: DAX steigt vor Weihnachtsfeiertagen weiter",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "USA beschränken Chip-Export nach China",
+    "photo": "TSMC Fab5.JPG",
+    "article": "Chipkrise",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Israel: Regierungswechsel und internationale Treffen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "UN-Sicherheitsrat wählt vorläufige Generalsekretärin",
+    "photo": "UN Security Council Press Conference on Syria (23225763303).jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Iran schließt Schulen wegen Energieknappheit",
+    "photo": "Shajareh Tayyebeh school in Minab photos from Mehr (3).jpg",
+    "article": "Angriff auf eine Schule in Minab 2026",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "US-Kongress verschärft Chip-Exportkontrollen nach China",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "AfD-Verbot: Debatte um Arbeitsgruppe",
+    "photo": "Reichstagsgebäude von Westen.jpg",
+    "article": "Reichstagsgebäude",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Warnstreiks bei VW im Fokus",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Insolvenzverfahren für Flughafen Rostock-Laage",
+    "photo": "Rostock-Laage Airport Lufthansa Airbus A319-112 D-AIBJ (DSC08246).jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Meyer Werft schließt Milliardenauftrag ab",
+    "photo": "German Naval Yards Kiel 2021.jpg",
+    "article": "Werft",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "SpaceX testflight captures lower stage",
+    "photo": "SpaceX Starship ignition during IFT-5.jpg",
+    "article": "Starship",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "US-Kongress verbietet Wetten auf Todesfälle",
+    "photo": "Washington Montage 2016.png",
+    "article": "Washington, D.C.",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Übernahmekampf: Commerzbank-Vorstände bieten Aufhebungsvereinbarung an",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "UN-Sicherheitsrat wählt vorläufige Generalsekretärin",
+    "photo": "On foot patrol in Mogadishu with an AMISOM Formed Police Unit 12 (8171800810).jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Journalist stirbt in Untersuchungshaft",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Bedingung leichter erfüllbar: EU und Großbritannien wenden Zölle auf E-Autos vorerst ab",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Warnstreiks bei VW: IG Metall ruft auf",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Grönlands Premierminister äußert US-Bedenken",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Mühlhausen: 17-Jähriger bei Messerangriff festgenommen",
+    "photo": "Altstadt Mühlhausen.JPG",
+    "article": "Mühlhausen",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "AfD-Verbotsfrage bleibt unklar",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Erneute Ermittlungen zu Hrant Dink",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Zugverkehr auf Krim-Brücke teilweise wieder aufgenommen",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Sicherheits- und Steuerfragen im Fokus",
+    "photo": "J. D. Vance (53068380577).jpg",
+    "article": "",
+    "how": "commons-suche+ki"
+   },
+   {
+    "story": "Datenleck bei Ikea-Dienstleister",
+    "photo": "IKEA Wien Westbahnhof, Vienna 02.jpg",
+    "article": "Erschließung (Gebäude)",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Galeria Insolvenz: Zukunft unklar",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Telekom plant KI-Rechenzentrum in Schweinfurt",
+    "photo": "Visualisierung des Projekts „Blue Swan“.png",
+    "article": "Blue Swan",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "AfD-Verbotsverfahren: Land- und Bundesdebatte",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "US-Senat prüft Chip-Exportkontrollen",
+    "photo": "Stralsund, Krankenhaus West, Haus (2013-07-27) 3, by Klugschnacker in Wikipedia.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Morning Briefing: Überraschende Entspannung bei Öl und Gas",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Energie: Preisverfall bei Öl und Gas – Kommt Deutschland durch den Winter?",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Künstliche Intelligenz: Microsoft-Chef fordert mehr KI-Forschung zum Schutz vor Hackern",
+    "photo": "Building92microsoft.jpg",
+    "article": "Microsoft",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Morning Briefing Podcast: Öl und Gas: Fast ein Drittel billiger / Koalition: Streit über AfD-Verbot",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Nikkei, Yen, Hang Seng: Asiens Börsen folgen Wall Street ins Plus – Zinssorgen bleiben",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Weihnachtsbäume: Kleiner und teurer? Deutschlands Lieblingstanne unter Druck",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "KI‑Experiment, Trump‑Reaktion, Serbische Explosionen",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+    "photo": "2026 Iran war collage.jpg",
+    "article": "Irankrieg 2026",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Mehrere Medien berichten über unterschiedliche Ereignisse",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "AfD und jüdisches Leben: Zwischen Schutzversprechen und \"Schuldkult\"",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Berichterstattung über Arbeitslosigkeit und politische Themen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 03.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Unterschiedliche Berichterstattung zu Trump und Versorgung",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Brisante Wende im griechischen Abhörskandal",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Proteste in Israel eskalieren",
+    "photo": "Us embassy jerusalem protest.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Trump, Ukraine, Rundfunk und SpaceX im Fokus",
+    "photo": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+    "article": "Donald Trump",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Mehrere Medien berichten über Iran‑Gas‑Krise",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "KI, Sicherheit und Datenleck: Medienfokus",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Alphabet zahlt EU-Steuern knapp",
+    "photo": "Google (23475072353).jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Krim-Brücke erneut Ziel von Angriffen",
+    "photo": "New Year's Eve from President of Ukraine Volodymyr Zelensky (31-12-2025) (cropped).jpg",
+    "article": "Wolodymyr Selenskyj",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Beirut-Proteste gegen Hisbollah-Entwaffnung",
+    "photo": "Beirutcity.jpg",
+    "article": "Beirut",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Magdeburg erinnert an Weihnachtsmarkt-Anschlag",
+    "photo": "Weihnachtsmarkt Magdeburg.jpg",
+    "article": "Magdeburger Weihnachtsmarkt",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Cyberangriffe erbeuten Staatsbediensteten-Daten",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ehrennadel für rechten Politiker umstritten",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Geisterfahrer verursacht tödlichen Frontalzusammenstoß",
+    "photo": "Falschfahrer.jpg",
+    "article": "Geisterfahrer",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Regierungsstürze und Proteste in Israel",
+    "photo": "Sarona CBD 01 (cropped).jpg",
+    "article": "Tel Aviv, Israel",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Angriff auf Israelladen in Stuttgart",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ticketschranken an deutschen Bahnhöfen",
+    "photo": "Rawlinna (AU), Train Station -- 2019 -- 0625.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "US-Geheimdienste vermuten Russland hinter Serbien-Explosion",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Beirut-Proteste gegen Hisbollah-Entwaffnung",
+    "photo": "Human chain 27 october beirut 3.jpg",
+    "article": "",
+    "how": "commons-suche+ki"
+   },
+   {
+    "story": "Einzelhandel enttäuscht im Weihnachtsgeschäft",
+    "photo": "2021 11 27 3563 copy.jpg",
+    "article": "",
+    "how": "commons-suche+ki"
+   },
+   {
+    "story": "Reparaturarbeiten nach ICE-Unfall in Potsdam",
+    "photo": "Bahnhof Potsdam Pirschheide - Gleis 3 (2025).jpg",
+    "article": "Bahnhof Potsdam Pirschheide",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Magdeburg gedenkt Weihnachtsmarkt-Anschlag",
+    "photo": "Magdeburg car attack.jpg",
+    "article": "Anschlag auf den Magdeburger Weihnachtsmarkt",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Vance im Fokus: Parteikrise und Kandidatur",
+    "photo": "J. D. Vance (55024106765).jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "ICE-Unfall in Brandenburg: Zwei Tote",
+    "photo": "ICE-2-Halbzug Radbruch.jpg",
+    "article": "ICE 2",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "AfD- und Israel-Proteste im Fokus",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "AfD-Verbotsverfahren: Kompromiss gesucht",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Warum die Preise fürs Fliegen abheben",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Gedenkfeier für Breitscheidplatz-Attentat",
+    "photo": "Charlottenburg Blick zum Bikini-Haus.jpg",
+    "article": "Breitscheidplatz",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Ticketschranken im deutschen Bahnverkehr",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Konflikt im Libanon: Tausende Hisbollah-Anhänger folgen Protestaufruf in Beirut",
+    "photo": "Beirut Protests 2019.jpg",
+    "article": "Proteste im Libanon 2019–20",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "US-Militär greift Drogenschiff im Pazifik an",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Proteste in Frankreich: Festnahmen und Polizeieinsatz",
+    "photo": "Trybunał Konstytucyjny wejście.JPG",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Islamist festgenommen wegen Anschlagsgefahr",
+    "photo": "Trybunał Konstytucyjny zima 2016.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Kooperation für AfD-Verbotsprüfung",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Proteste in Tel Aviv gegen neue Regierung",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Explosion in serbischer Sprengstofffabrik",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Melania Trump wehrt sich gegen Epstein-Spekulation",
+    "photo": "F20251106AH-2437 First Lady Melania Trump delivers remarks after receiving the “Patriot of the Year” award (3x4 cropped).jpg",
+    "article": "Melania Trump",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Zehn Jahre nach Breitscheidplatz-Attentat",
+    "photo": "Goldener Riss - Mahnmal für den Anschlag auf den Weihnachtsmarkt auf dem Breitscheidplatz in Berlin 04.jpg",
+    "article": "Goldener Riss",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Freie Wähler wählen Doppelspitze",
+    "photo": "Dr. Fabian Mehring, MdL FREIE WÄHLER (cropped).jpg",
+    "article": "Fabian Mehring",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "SPD nominiert Doppelspitze und Stellvertreter",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Innenminister Dobrindt im Fokus",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Israel: Proteste gegen neue Regierung",
+    "photo": "המחאה נגד ההפיכה המשפטית, קפלן פינת מנחם בגין, 4 במרץ 2023.jpg",
+    "article": "Proteste in Israel 2023",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "ICE-Unfall in Brandenburg",
+    "photo": "Bahnhof Medienstadt Babelsberg 071021.jpg",
+    "article": "Bahnhof Potsdam Medienstadt Babelsberg",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Einbruch in Gelsenkirchen: Sicherheitslücken aufgedeckt",
+    "photo": "Heinrich-König-Platz, Gelsenkirchen-Mitte, Niemcy (2).jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "+++ Iran-Krieg +++: USA verhängen weitere Sanktionen gegen Iran-Handel",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Notstand wegen El Niño: Zwölf Tote bei schweren Überschwemmungen in Ecuador",
+    "photo": "Windpark Pilsum.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Steinmeier beklagt staatliche Fehler",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Freie Wähler stellen neue Führung auf",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Rumänien beschuldigt Russland Drohnenangriffe",
+    "photo": "Containerhafen Hamburg - panoramio (2).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Bundesrat fordert Arbeitsgruppe zum AfD-Verbotsverfahren",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Zehn Jahre nach Breitscheidplatz-Anschlag",
+    "photo": "Terroranschlag-Berlin-Breitscheidplatz-2016 (2) (31731061626) (square crop).jpg",
+    "article": "Anschlag auf den Berliner Weihnachtsmarkt an der Gedächtniskirche",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "SPD‑Führung: Doppelspitze und Stellvertreter",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Mangione verurteilt zu 35 Jahren Haft",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "AfD-Regierung lockert Beamtenverfassungstreue",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Linke Partei vor Unterwanderungswarnung",
+    "photo": "09'2022 Constitutional Tribunal 2.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Rumänien beschuldigt Russland Drohnenangriffe",
+    "photo": "Navy Moskva and Ternopil 2012 G1.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Oklahoma fordert Offenlegung von Epstein‑Akten",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Zeugnisfehler in Niedersachsen",
+    "photo": "Demonstration of supporters of changes to the law on the Constitutional Tribunal in Poland 13 12 2015.JPG",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "US-Demokraten planen Untersuchung Iran-Krieg",
+    "photo": "09'2022 Constitutional Tribunal 1.jpg",
+    "article": "",
+    "how": "ki-suche"
+   }
+  ]
+ },
+ "eu": {
+  "stories": 81,
+  "with_photo": 81,
+  "sources": {
+   "wikipedia-suche+ki": 17,
+   "themenfoto": 51,
+   "ki-suche": 7,
+   "wikipedia-thema+ki": 5,
+   "commons-suche+ki": 1
+  },
+  "photos": [
+   {
+    "story": "Lawinenwarnung schneidet Tirol ab",
+    "photo": "Danger of Avalanches sign.jpg",
+    "article": "Lawinenkommission",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Kiew bombardiert nach Weihnachtsruhe",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ecuador Floods and Landslides Leave 17 Dead",
+    "photo": "Vergleich Wärmepumpe Heizkessel.png",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Finnland meldet russische Luftfahrtverletzung",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ukraine: Waffenruhe trotz Verstöße",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Finnland: Flugobjekt über Land abgeschossen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Missileabsturz in Finnland",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "König Charles hält Weihnachtsansprache",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Cyberangriff auf Iberia und weitere Unternehmen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Pope’s Christmas Message Highlights Global Conflicts",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Pape ruft zu Frieden in Krisengebieten",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ukraine: Weihnachtspause nach Angriffen",
+    "photo": "Gostomel-airport.jpg",
+    "article": "Schlacht um den Flughafen Kiew-Hostomel",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Mehrere Naturkatastrophen weltweit",
+    "photo": "Vergleich Wärmepumpe Heizkessel.png",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Waffenruhe in der Ukraine bleibt größtenteils intakt",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Pape, Medikamente, Proteste: Medienberichterstattung",
+    "photo": "Christmas Prešov15Slovakia11.JPG",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Mehrere Medien berichten über unterschiedliche Ereignisse",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Berichterstattung zu drei Ereignissen",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Mehrere Medien berichten über unterschiedliche Ereignisse",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Weihnachten in Bethlehem wieder gefeiert",
+    "photo": "Church of the Nativity (Bethlehem, 2008).jpg",
+    "article": "Bethlehem",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Selbstmordanschlag bei Trauerfeier in Pakistan",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Christen in Syrien erleben Angst",
+    "photo": "Martyrs' Church, Aleppo 26 December 2017 (1).jpg",
+    "article": "Christentum in Syrien",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Zwei Babys aus Fenster geworfen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "USA und China verlängern Zollpause",
+    "photo": "Containerhafen Hamburg - panoramio (2).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "SpaceX begrenzt Starlink in Ukraine",
+    "photo": "SpaceX Demo-2 Launch (NHQ202005300044) (cropped).jpg",
+    "article": "Falcon 9",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "UN bestätigt interimistische Generalsekretärin",
+    "photo": "Catherine Pollard, 2025.jpg",
+    "article": "Catherine Pollard",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "ICRC-Büro in Kyiv brennt nach russischer Luftschlacht",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Frankreich verschiebt Präsidentschaftswahl um eine Woche",
+    "photo": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Cyberangriff auf Pressekommission",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Studenten nominiert Ex-Notenbankchef",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Neutrale Berichterstattung über spanisches Parlament",
+    "photo": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Finnische Luftwaffe schießt Flugobjekt ab",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Spanien boycotzt Eurovision 2027 wegen Israel",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Europäische Aktien steigen trotz US‑Chip‑Beschränkungen",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Zaporijia im Fokus russischer Angriffe",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Trump empfängt Eisenkot in Florida",
+    "photo": "Gadi Eisenkot 2 (cropped).jpg",
+    "article": "Gadi Eisenkot",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Clint Eastwood im Alter von 96 Jahren gestorben",
+    "photo": "Clint Eastwood at 2010 New York Film Festival.jpg",
+    "article": "Clint Eastwood",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Russische Raketenangriffe auf Kiew und Zaporijjia",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "USA kämpft mit Measles-Problem",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Narcotraffic in Marseille und Nord",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "SpaceX erzielt Doppelrückholung",
+    "photo": "The SpaceX Factory.jpg",
+    "article": "SpaceX",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Supreme Court upholds Rubiales conviction",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Kessaci verlässt Ecologistes, tritt Glucksmann bei",
+    "photo": "Amine Kessaci 2024-rev1.jpg",
+    "article": "Kessaci",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Mehrere Angriffe im Nahen Osten",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "US-Exportkontrollen betreffen europäische Chipfirmen",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ukraine nutzt heimische Rakete",
+    "photo": "FP-7 and FP-9 ballistic missile mock-ups - MSPO 2026, Poland, Kielce.jpg",
+    "article": "Fire Point FP-7",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Russland bereitet neue Luftangriffe vor",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "US-Exportbeschränkungen für KI-Chips",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "UN-Nachfolge: Pollard als Übergangslösung",
+    "photo": "UN Equestrian Peacekeeping Monument New York City.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Macron fordert neue Mission im Libanon",
+    "photo": "Members of a French military unit arrive at their encampment near a shell-damaged building. French troops and US Marines have been deployed in Lebanon as part of a multi-national pe - DPLA - 1ca7fda877fab0b03d6c54cc4fd6b98f.jpeg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Explosion in serbischer Sprengstofffabrik",
+    "photo": "Sava by Barič IMG 0803 baric explosives plant.jpg",
+    "article": "Barič (Obrenovac)",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "EU-UK EV-Handel: Zollstopp vereinbart",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Zwei Polarbären in Island getötet",
+    "photo": "2024-01-22 Iceland Photomontage Polar Bear.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Grönland bereitet sich auf mögliche Entführung vor",
+    "photo": "Nuuk, Greenland skyline aerial view.jpg",
+    "article": "Nuuk",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "240 Migranten auf unbewohnten Inseln",
+    "photo": "SS-Kaserne Nürnberg 001.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Krim-Brücke: Zugverkehr gestoppt",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Sturm Diane trifft Spanien",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Eurostar Cyberattack Affects Customer Data",
+    "photo": "Croisement Thalys-Eurostar Neige en Savoie (février 2023).JPG",
+    "article": "Eurostar",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Ukraine greift Kerch-Brücke erneut an",
+    "photo": "Строительство Крымского моста (октябрь 2015) · 1.jpg",
+    "article": "",
+    "how": "commons-suche+ki"
+   },
+   {
+    "story": "Drohnenangriffe auf drei Schiffe im Schwarzen Meer",
+    "photo": "Rostov-on-Don Sea Trade Port (A Port of Five Seas), Rostov-on-Don, Russia.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Israelische Regierung und Proteste",
+    "photo": "המחאה נגד ההפיכה המשפטית, קפלן פינת מנחם בגין, 4 במרץ 2023.jpg",
+    "article": "Proteste in Israel 2023",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Hezbollah‑Rally in Beirut mit Protesten",
+    "photo": "Dec 10 2006 anti-government rally Beirut.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Teenagers Charged with Terror Plot",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Netanjahu-Proteste in Israel",
+    "photo": "Benjamin Netanyahu, February 2023.jpg",
+    "article": "Benjamin Netanjahu",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Diplomaten besprechen neue Einigungen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Proteste in Frankreich: Polizeipräsenz und Demonstrationsverbot",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Löhne und Weihnachtsmärkte: Wirtschaftliche Fragen",
+    "photo": "Christkindlesmarkt nuernberg.jpg",
+    "article": "Weihnachtsmarkt",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "KI im Krieg: Zukunftsvisionen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Mobilisation in Frankreich 19. Dezember",
+    "photo": "Manifestation retraites 11 février 2023 Besançon Toufik-de-Planoise.jpg",
+    "article": "Proteste gegen die Rentenreform in Frankreich 2023",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Jordan executes nine people",
+    "photo": "Jordan River.jpg",
+    "article": "Jordan",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Pigasse ruft zur Koalition auf",
+    "photo": "Matthieu Pigasse.jpg",
+    "article": "Pigasse",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Cyberangriffe treffen australisches Innenministerium",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ukraine attack on Crimean Bridge",
+    "photo": "View of the arches of the Crimean Bridge.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "US-Intelligence verdächtigt Russland",
+    "photo": "Barič explosion from 30km away.jpg",
+    "article": "Explosionskatastrophe in Barič 2026",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Drohnenangriffe auf Rumänien",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Proteste in Tel Aviv gegen Regierung",
+    "photo": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Explosion in serbischer Munitionsfabrik",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ergebnisse der 2027-Präsidentschaftswahl",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Proteste in Frankreich: Polizei und Gewalt",
+    "photo": "Manifestation parisienne du 24 octobre 2026 (20).jpg",
+    "article": "Gen-Z-Proteste",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Proteste in Frankreich vor Weihnachten",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "19 Tote bei Lampedusa-Desaster",
+    "photo": "SS-Kaserne Nürnberg 001.jpg",
+    "article": "",
+    "how": "themenfoto"
+   }
+  ]
+ }
+}
