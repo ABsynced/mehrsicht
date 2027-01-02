@@ -1,0 +1,1485 @@
+{
+ "de": {
+  "stories": 158,
+  "with_photo": 155,
+  "sources": {
+   "wikipedia-suche+ki": 27,
+   "themenfoto": 107,
+   "wikipedia-thema+ki": 10,
+   "ohne Foto": 3,
+   "commons-suche+ki": 1,
+   "ki-suche": 10
+  },
+  "photos": [
+   {
+    "story": "USA und Israel greifen Iran an",
+    "photo": "2026 Iran war collage.jpg",
+    "article": "Irankrieg seit 2026",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Iranische Angriffe eskalieren",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Waffenruhe endet, Luftalarm ausgelöst",
+    "photo": "Porzellangasse 24 Luftschutzsirene.jpg",
+    "article": "Luftalarm",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Mehr als 10.000 Bundesbedienstete haben Nebentätigkeiten",
+    "photo": null,
+    "article": null,
+    "how": null
+   },
+   {
+    "story": "Frauenanteil in Dax-Vorständen steigt",
+    "photo": null,
+    "article": null,
+    "how": null
+   },
+   {
+    "story": "Smartphone wird digitaler Ausweis",
+    "photo": "Personalausweis (2024).png",
+    "article": "Personalausweis (Deutschland)",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "USA setzen \"Mutter aller Bomben\" ein",
+    "photo": "MOAB bomb.jpg",
+    "article": "GBU-43/B Massive Ordnance Air Blast",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Gaspreise und Flüge in der Region",
+    "photo": null,
+    "article": null,
+    "how": null
+   },
+   {
+    "story": "US-Kongress und Kuba: unterschiedliche Berichterstattung",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Sturmtief Eric verursacht Stromausfälle",
+    "photo": "Sturmfront auf Doppler-Radar-Schirm.jpg",
+    "article": "Sturmtief",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Kalifornien: Wintersturm verursacht Überschwemmungen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Digitale Brieftasche \"d-you\" startet",
+    "photo": "NFC touch interactions 2.jpg",
+    "article": "",
+    "how": "commons-suche+ki"
+   },
+   {
+    "story": "Silvester 2027 weltweit gefeiert",
+    "photo": "Sydney Harbour Bridge from Circular Quay.jpg",
+    "article": "Sydney Harbour Bridge",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "US- und Kuba-Drohnenkonflikt",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Tankrabatt endet, Spritpreise steigen",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "US-Angriff auf Kuba: Reaktionen weltweit",
+    "photo": "Photograph of the La Habana Naval Shipyard.jpg",
+    "article": "US-amerikanischer Angriff auf Kuba 2026",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Todesfälle im Gazastreifen nach israelischen Angriffen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Sturm in Frankreich verursacht Stromausfall",
+    "photo": "Vergleich Wärmepumpe Heizkessel.png",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Brief der US-Geheimdienste: Kuba soll Drohnenkapazitäten zuletzt ausgebaut haben",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "+++ Nahost-Konflikt +++: Briten ziehen Botschaftspersonal aus dem Iran ab",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Kuba - Präsident Diaz-Canel ruft nach US-Angriff zu Geschlossenheit auf",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Sturmtief Eric verursacht Stromausfälle",
+    "photo": "Vergleich Wärmepumpe Heizkessel.png",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Krieg in der Ukraine: Waffenruhe endet",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Nahost‑Konflikt: Liveblog‑Berichterstattung",
+    "photo": "Attack on IRIB's Live News Broadcasting Studio 07 (2).jpg",
+    "article": "Israelisch-iranischer Krieg 2025",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Gedenkfeier für Crans-Montana-Opfer",
+    "photo": "Le Constellation, Crans-Montana, 2026.jpg",
+    "article": "Brandkatastrophe von Crans-Montana",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Kalifornisches Gericht stoppt Todesstrafe-Umwandlung",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "KI als Komplize: Verfassungsschutz warnt vor Cyberangriffen „in ungekanntem Ausmaß“",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Einsatzgeschehen an Silvester: 31-Jähriger stirbt durch eigene Kugelbombe",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ostsee-Schifffahrt: Fähre läuft auf dem Weg von Dänemark nach Rostock auf Grund",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ukraine: Sechs Tote bei russischen Angriffen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Winterklausur in Kloster Seeon: CSU fordert automatischen Ausgleich der kalten Progression",
+    "photo": "Kloster Seeon 1.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Mindestlohn steigt auf 14,60 Euro",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Trump-Beratung zum Iran",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Jahrestag der Crans-Montana-Brandkatastrophe",
+    "photo": "Crans-Montana.jpg",
+    "article": "Crans-Montana",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "USA erhöhen Zölle auf kanadische Autos",
+    "photo": "2008 Daihatsu Mira-Custom 01.jpg",
+    "article": "Kei-Car",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Tankrabatt endet, Preise steigen",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Trump ernennt Zeldin zum UN-Botschafter",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Silvesterproteste in mehreren deutschen Städten",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "China kündigt Gegenmaßnahmen an",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Reformen und Koalitionsdruck im Fokus",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Vilnius - EU-Ratspräsidentschaft: Litauen übernimmt den Vorsitz",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Euro-Bargeld 2002: Einführung und Reaktionen",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Alter Paragraf aus Kaltem Krieg: Trump erwägt Antikommunismus-Gesetz gegen Kuba-Sympathisanten",
+    "photo": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+    "article": "Trump",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Ein Toter: Trotz Böllerverbot knallt es in den Niederlanden",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Roma-Mädchen in Ungarn erschossen",
+    "photo": "Roma Pride 2025 (007) - Szilvási Gipsy Folk Band.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Jugendproteste Silvester",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Lawine verschüttet Dorf in Kaschmir",
+    "photo": "A river sight from Gurez-Tulail Valley.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Merz ruft zu Reformen und Geduld",
+    "photo": "Reichstagsgebäude von Westen.jpg",
+    "article": "Reichstagsgebäude",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Silvester 2027 weltweit",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Busunglück in der Türkei",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Münster evakuiert nach „Allahu Akbar“-Ruf",
+    "photo": "Münster, St.-Paulus-Dom, Kreuzkapelle -- 2019 -- 3858-62.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Cyberangriff auf Brandenburger Landtag",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Hagelschauer verursachen Unfälle auf A31",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Tankrabatt endet, Chaos an Tankstellen",
+    "photo": "Pakn'Save Fuel.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Börsenjahr 2026: Renditen, KI und Schocks",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Waffenruhe zum Jahreswechsel im Ukraine-Krieg",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "US-Angriff auf Kuba: Reaktionen der Regierung",
+    "photo": "US Interest section Havana 4495.jpg",
+    "article": "Botschaft der Vereinigten Staaten in Havanna",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Elektroauto‑Zulassungen 2026 steigen",
+    "photo": "Tesla Model 3 (2023) Autofrühling Ulm IMG 9282.jpg",
+    "article": "Tesla Model 3",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "SPD fordert Erbschaftsteuerreform",
+    "photo": "Bundesverfassungsgericht IMGP1634.jpg",
+    "article": "Bundesverfassungsgericht",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Berufswelt - DGB-Chefin Fahimi: \"Jeder Betrieb sollte schnell Einsatz von KI am Arbeitsplatz regeln\"",
+    "photo": "Yasmin Fahimi - Vorsitzende des Deutschen Gewerkschaftsbundes.webp",
+    "article": "Fahimi",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Silvesterfeierlichkeiten in Frankfurt und New York",
+    "photo": "Frankfurt am Main, Central business district (2024).jpg",
+    "article": "Frankfurt",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Cyberangriffe in Europa",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Kuba und Washington: Dialogfrage",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Honigfalle: Berichte: Anwältin soll für China US-Diplomaten umgarnt haben",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Leverkusen: sieben Tote nach Hauseinsturz",
+    "photo": "Building in Frankfurt am Main at night 2021-04-04 01.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Gefangenenaustausch im Ukraine-Krieg",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Trump telefoniert mit Putin über Ukraine",
+    "photo": "Владимир Путин (18-06-2023) (cropped).jpg",
+    "article": "Wladimir Wladimirowitsch Putin",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Snapchat zahlt bis zu 500 Millionen Dollar",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "NATO-General warnt vor russischer Truppenaufstellung",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Meta-KI-Chef entschuldigt sich",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Tesla plant neue Werkshalle in Grünheide",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Hausinsturz in Leverkusen, acht Tote",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Asylverfahren am Flughafen Karlsruhe",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Anschlag auf Rüstungsunternehmen geplant",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Silvesterfeuerwerk und Böller‑Debatte",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Silvester: Feuerwerk, Alternativen und Risiken",
+    "photo": "Duesseldorf Firework 2007.jpg",
+    "article": "Feuerwerk",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Staatliche Förderung der Börsen-Altersvorsorge 2027",
+    "photo": "Funktionsweise von Investmentfonds Grafik BVI Bundesverband Investment und Asset Management.jpg",
+    "article": "Offener Investmentfonds",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Rubio betont keine Herrschaft über Kuba",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Krieg in der Ukraine: Entwicklungen und Gefangenentausch",
+    "photo": "Protests Against War in Ukraine 097 - Love Not War - Help Ukraine (51909265475).jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Spritpreisdeckel: Erwartungshaltung und Preisprognosen",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "UNO-Sicherheitsrat diskutiert US-Angriff auf Kuba",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Negativpreis für Wirtschaftsministerin",
+    "photo": "AC SO Karlspreis-Europa-Forum 2026 13. Mai Katherina Reiche III.jpg",
+    "article": "Katherina Reiche",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Kanzlerwahl: SPD fordert Offenlegung",
+    "photo": "Voting booths.png",
+    "article": "Geheime Wahl des Regierungschefs im Parlament",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Feijóo wird zur Regierungsbildung beauftragt",
+    "photo": "Alberto Núñez Feijóo 2025a (cropped).jpg",
+    "article": "Alberto Núñez Feijóo",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Gefangenenaustausch zwischen Russland und Ukraine",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Italienischer Haushalt 2027 genehmigt",
+    "photo": "Giorgia Meloni Official 2024 (cropped).jpg",
+    "article": "Giorgia Meloni",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Google-KI-Code gestohlen",
+    "photo": "Googleplex HQ (cropped).jpg",
+    "article": "Google",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Finnland: Raketenvorfall und diplomatischer Austausch",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Gedenktafel für Synagoge in Cottbus gestohlen",
+    "photo": "Wolff-tablica.jpg",
+    "article": "Gedenktafel",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Aktienmarkt und Unternehmensbewertung im Fokus",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Woidke hinterfragt MPK‑Ost",
+    "photo": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Familiennachzug für Migranten ausgesetzt",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Hauseinsturz in Leverkusen: Suche nach Vermissten",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Silvesterfeuerwerk startet in Deutschland",
+    "photo": "New Year Berlin.jpg",
+    "article": "Silvester",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "SPD will geheime Kanzlerwahl abschaffen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Klimabedingte Schäden 2026",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Gesundheitsreform: Terminverknappung erwartet",
+    "photo": "Stralsund, Krankenhaus West, Haus (2013-07-27) 3, by Klugschnacker in Wikipedia.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Netanjahu ruft zu Protesten auf",
+    "photo": "הפגנה 19.12.26 תמונה כללית.jpg",
+    "article": "Proteste gegen die Regierung Eisenkot in Israel",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Wirtschaft - Sachsens Ministerpräsident Kretschmer will wieder russisches Gas und Öl beziehen",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Wehrbeauftragter fordert schnelleren Ausbau der Bundeswehr",
+    "photo": "German Panavia Tornado.JPG",
+    "article": "Panavia Tornado",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "\"Hier ergibt sich niemand\": Kubas Präsident will nicht mit den USA reden",
+    "photo": "Miguel Diaz-Canel on July 7, 2025 (cropped).jpg",
+    "article": "Miguel Díaz-Canel",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Haus in Leverkusen einstürzt",
+    "photo": "2022-11-04-Mehrfamilienhaus-Rheinbabenallee.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Putin räumt russische Rakete in Finnland ein",
+    "photo": "Pershing-2 two stage version.jpg",
+    "article": "Rakete",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Fico trifft Putin, Kritik wächst",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "US-Kuba-Spannungen eskalieren",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Mehrfamilienhaus in Leverkusen einstürzt",
+    "photo": "Building in Frankfurt am Main at night 2021-04-04 01.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Saicic gewinnt Serbiens Präsidentschaft",
+    "photo": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "US-Kongress: Neuer Speaker und Machtwechsel",
+    "photo": "P20220311AS-1321 (52028887461).jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Minijob-Verdienstgrenze 2027 erhöht",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Renten- und Dachdeckerdebatte",
+    "photo": "2020-02-13 Deutscher Bundestag IMG 3440 by Stepro.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Trump verweigert Chipgesetz",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Rüstungsexporte erreichen Rekordwert",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Schutzstatus Syrer: Abschiebungen und Proteste",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Krieg in der Ukraine: aktuelle Entwicklungen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Hasina‑Rückkehr löst Ausschreitungen aus",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Marschflugkörper über Finnland abgeschossen",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ukraine: Tote nach russischen Angriffen",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Kamerun: Rap‑Konzert endet in Tragödie",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Hisbollah-Militärchef bei israelischem Angriff getötet",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Schiff mit Flüchtlingen vor Kreta gesunken",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Proteste in Tel Aviv",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Gazastreifen - Außenminister Wadephul fordert von Israel mehr Hilfslieferungen für die Bevölkerung",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Sicherheitsrat und militärische Schlagzeilen",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Waffenruhe in der Ukraine verlängern",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "US-Politik um Kuba",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Kamerun: Tote bei Rap-Konzert",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Verbraucherstimmung: Studie: Mehrheit der Bundesbürger pessimistisch",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Hacker-Szene - Chaos Computer Club Kongress in Hamburg",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Schwesig und Merz müssen Schwarz-Rot retten: Droht ab Februar der nächste Knall?",
+    "photo": "German Foreign Minister Steinmeier Participates in the Counter-ISIL Ministerial Plenary Session - Flickr - U.S. Department of State (1).jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Hisbollah bestätigt Tod Generalstabschef",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Proteste in Israel gegen neue Regierung",
+    "photo": "Israel Housing Protests Tel Aviv August 6 2011b.jpg",
+    "article": "Proteste in Israel 2011/2012",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Kassen kritisieren 7‑Tage‑Garantie",
+    "photo": "Stralsund, Krankenhaus West, Haus (2013-07-27) 3, by Klugschnacker in Wikipedia.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "OSZE stimmt Vorsitz für vier Jahre zu",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "El Niño verursacht Hochwasser und Hitze",
+    "photo": "Krummhörn, Deich, 2010-06 CN-05.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "US-Militär in Küstenregion Kubas",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Silvesterböller: Forderung nach Landesverbote",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Serbien wählt neuen Präsidenten",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Bundesnetzagentur kritisiert Bahn-Baustellen",
+    "photo": "Senden, Dortmund-Ems-Kanal -- 2014 -- 2991-5.jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Handelskonflikt: China hält Ergebnisse zu US-Handelshemmnissen vorerst zurück",
+    "photo": "President Trump Meets with the Vice Premier of China (33666038578).jpg",
+    "article": "",
+    "how": "ki-suche"
+   },
+   {
+    "story": "Elektroautos: Hohe Nachfrage 2026 lässt Neuwagen deutlich teurer werden",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Masern-Ausbruch in den USA",
+    "photo": "Stralsund, Krankenhaus West, Haus (2013-07-27) 3, by Klugschnacker in Wikipedia.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Israel tötet Hisbollah- und Hamas-Führer",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Gewissensentscheidung statt Fraktionslinie: Grüne starten neuen Anlauf für AfD-Verbotsprüfung",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Flughafen-Transit in München: Sechs Wochen im Transit – dann zurück ins Ungewisse",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "US-Militär in Florida nahe Kuba",
+    "photo": "Boca Del Mar, FL 33433, USA - panoramio.jpg",
+    "article": "Boca Raton",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Polen meldet russische Drohne im Luftraum",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Israelische Angriffe im Gazastreifen",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Hisbollah-Kommandeur im Libanon getötet",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Israelischer Luftangriff nahe Beirut",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ausschreitungen in Tel Aviv gegen neue Regierung",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Polnische Luftwaffe fängt russisches Flugzeug ab",
+    "photo": "Ilyushin Il-20M (2).jpg",
+    "article": "Iljuschin Il-20M",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Mutter und Tochter nach Syrien zurück",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "40 Tote bei Weihnachtsspenden in Nigeria",
+    "photo": "Stralsund, Krankenhaus West, Haus (2013-07-27) 3, by Klugschnacker in Wikipedia.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ebola‑Toten im Kongo steigen über 7.000",
+    "photo": "Ebola virus em.png",
+    "article": "Orthoebolavirus",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Islamistischer Gefährder in Berlin wieder frei",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Israelischer Luftschlag tötet Hisbollah-Führer",
+    "photo": "Beirutbarr.jpg",
+    "article": "Anschlag auf die Multinationalen Streitkräfte im Libanon am 23. Oktober 1983",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Explosion in Jülich, vermisster Mann",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Russenangriff auf Kiew nach Weihnachtswaffenruhe",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   }
+  ]
+ },
+ "eu": {
+  "stories": 85,
+  "with_photo": 85,
+  "sources": {
+   "wikipedia-suche+ki": 14,
+   "themenfoto": 69,
+   "wikipedia-thema+ki": 2
+  },
+  "photos": [
+   {
+    "story": "Israel und USA führen Angriff auf Iran",
+    "photo": "Attack on IRIB's Live News Broadcasting Studio 07 (2).jpg",
+    "article": "Israelisch-iranischer Krieg 2025",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Mehrere internationale Ereignisse im Fokus",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Sturm Eric: Stromausfall und Warnungen",
+    "photo": "Krummhörn, Deich, 2010-06 CN-05.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Mehrere Ereignisse im Fokus",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "E-Auto-Förderung und internationale Rohstoffpolitik",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Sturm‑ und Schneefälle in Europa",
+    "photo": "Vergleich Wärmepumpe Heizkessel.png",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Gaza: 18 Tote bei israelischen Angriffen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Erinnerung an Crans-Montana-Brand",
+    "photo": "Le Constellation, Crans-Montana, 2026.jpg",
+    "article": "Brandkatastrophe von Crans-Montana",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Tankrabatt endet, Preise steigen",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Neujahrsschwimmer bei Sturm Eric",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Neutrale Schlagzeilen zu vier Ereignissen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Studienwahl und Hörspiele: Zwei Medien berichten",
+    "photo": "FMS PTS Wien 3 int 05.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ereignisse in Europa: Covid-Variante und Sturm",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ruhiger Front 2026",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Neutrale Betrachtung von Neujahrsvorsätzen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "USA erhöhen Zölle auf kanadische Autos",
+    "photo": "Containerhafen Hamburg - panoramio (2).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Macron verabschiedet sich",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Cyberangriff stoppt Verkehrsdienste",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ereignisse in Frankreich und Japan",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Neutrale Berichterstattung zu TV- und Sicherheitsereignissen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Kuba und Architektur: Zwei unterschiedliche Themen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Feuerwerk und Polizeikontrolle",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ukraine: Truce Violated, Civilians Killed",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Unterschiedliche Medienberichterstattung",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Lawinen‑Todesfall in Kaschmir",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+    "photo": "Friedrich Merz in 2026.jpg",
+    "article": "Merz",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "Rest in Peace: Our tribute to the biggest stars and cultural figures we lost in 2026",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Willkommen in 2027 - erste Länder begrüßen das neue Jahr",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Elon Musk und Gene Yoon: Wirtschaft und Trauer",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Challenging states, datacentres and fossil fuel offenders: a year of climate court wins",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Diese positiven Trends brachte 2026",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Sydney feiert 2027 mit Feuerwerk",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Greek cabinet ministers barred from testifying in Predator spyware trial",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Chinese engines are powering new wave of Russian drones, experts say",
+    "photo": "MAKS Airshow 2013 (Ramenskoye Airport, Russia) (524-34).jpg",
+    "article": "Awiadwigatel PD-14",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Hauseinsturz in Leverkusen: Haftbefehl wegen Mordverdachts gegen 56-Jährigen",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Waffenruhe in der Ukraine für 48 Stunden",
+    "photo": "Normandy format talks in Minsk (February 2015) 03.jpeg",
+    "article": "Minsk II",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Kalifornien: Wintersturm verursacht Überschwemmungen",
+    "photo": "Krummhörn, Deich, 2010-06 CN-05.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Gucci-Chef kritisiert Kunden",
+    "photo": "Gucci Shop, Via Montenapoleone, Milan.jpg",
+    "article": "Gucci",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "US-Angriff auf Kuba: Reaktionen im Fokus",
+    "photo": "Damas de Blanco demonstration in Havana, Cuba.jpg",
+    "article": "Menschenrechtssituation in Kuba",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Mehrere Medien berichten über unterschiedliche Ereignisse",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Gefangenenaustausch vor Neujahr",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Kuba und Ukraine: Medienfokus",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Cyberangriff und Medienberichterstattung",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Rekonsiliasion, Inflation, Steuern und Preise",
+    "photo": "Verwaltungs- und Fabrikgebäude Liebermannstr 75 85 01554.JPG",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Medien berichten unterschiedlich",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Leverkusen Hausinsturz: sieben Tote",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Verschiedene Medien berichten über 2026 und 2027",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Neutraler Überblick zu aktuellen Meldungen",
+    "photo": "Krummhörn, Deich, 2010-06 CN-05.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Regalos de Reyes y política francesa",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "US-Angriff auf Kuba: Reaktionen weltweit",
+    "photo": "Photograph of the La Habana Naval Shipyard.jpg",
+    "article": "US-amerikanischer Angriff auf Kuba 2026",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Congo-Brazzaville : libération de Jean-Marie Michel Mokoko et André Okombi Salissa, figures de l’opposition graciées par le président Denis Sassou Nguesso",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Google victime d’un vol de secrets de fabrication de ses modèles d’IA Gemini 4",
+    "photo": "Google Gemini Screenshot (2026).png",
+    "article": "Gemini (Sprachmodell)",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Ukraine: Russland plant Angriff vor Neujahrsruhe",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "König beauftragt Regierungsbildung",
+    "photo": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Klimaereignisse 2026: globale Folgen",
+    "photo": "Vergleich Wärmepumpe Heizkessel.png",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Russischer Marschflugkörper in Finnland",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Leverkusen: Mehrfamilienhaus einstürzt",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Zelensky warnt vor russischer Offensiv",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Linke und Landtagswahl in Niedersachsen",
+    "photo": "Hannover -neuer Niedersächsischer Landtag- 2018 by-RaBoe 16.jpg",
+    "article": "Wahl zum 20. Niedersächsischen Landtag",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "USA‑Kuba Spannungen eskalieren",
+    "photo": "Uscapitolindaylight.jpg",
+    "article": "Embargo der Vereinigten Staaten gegen Kuba",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Saičić gewinnt serbische Präsidentschaft",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Trump verweigert Chipgesetz-Unterschrift",
+    "photo": "Frankfurt Taunusturm.Skyline.20130402.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Arabische Bürger in Israel erleben Rassismus",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Hezbollah bestätigt Tod Kommandeurs",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Mehr als 20 Tote bei Kamerun-Konzert",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Kindertod bei Freizeitpark",
+    "photo": "Bundestag Berlin Deutschland Reichstagsgebäude - 06.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Sébastien Lecornu besucht Militär in Guyane",
+    "photo": "Portrait officiel de Sébastien Lecornu - Ministre des Armées (cropped 2).jpg",
+    "article": "Sébastien Lecornu",
+    "how": "wikipedia-thema+ki"
+   },
+   {
+    "story": "OSZE stimmt Vorsitz für vier Jahre zu",
+    "photo": "Berlaymont building (DSCF7542-DSCF7548).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Ukraine: Warnung vor neuen Angriffen",
+    "photo": "New Year's Eve from President of Ukraine Volodymyr Zelensky (31-12-2025) (cropped).jpg",
+    "article": "Wolodymyr Selenskyj",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Teddy Riner hält Rallye in Guadeloupe",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Hezbollah-General bei israelischer Luftangriff getötet",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Serbien wählt Präsidenten",
+    "photo": "European Parliament hemicycle Strasbourg (cropped).jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Proteste in Tel Aviv gegen Regierung",
+    "photo": "Israel Housing Protests Tel Aviv August 6 2011b.jpg",
+    "article": "Proteste in Israel 2011/2012",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "US-Flugzeuge nach Florida verlegt",
+    "photo": "Andersenafb-parking-ramp-b-52s.jpg",
+    "article": "Militärflugplatz",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Drohnenvorfall an polnischer Grenze",
+    "photo": "9-10 September 2025 Russian drone incursion into Poland.jpg",
+    "article": "Eindringen russischer Drohnen in polnischen Luftraum im September 2025",
+    "how": "wikipedia-suche+ki"
+   },
+   {
+    "story": "Israelischer Luftangriff auf Hezbollah",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Netanyahu ruft zum Kampf gegen Eisenkot",
+    "photo": "Auswärtiges Amt 0802.jpg",
+    "article": "",
+    "how": "themenfoto"
+   },
+   {
+    "story": "Kiew bombardiert nach Weihnachtsruhe",
+    "photo": "Bundesministerium der Verteidigung in Berlin.jpg",
+    "article": "",
+    "how": "themenfoto"
+   }
+  ]
+ }
+}
